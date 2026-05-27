@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Propergenix Pvt Ltd - Rentals • Fleets • Finance • RTO</title>
+  <meta name="description" content="Propergenix Pvt Ltd — car rentals, dealership, finance & loan, insurance & RTO work, labour supply. Based in Vashi, Navi Mumbai.">
+  <link rel="icon" type="image/png" href="logo.jpeg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Propergenix Pvt Ltd" />
+  <meta property="og:description" content="Car rentals, dealership, finance & insurance, RTO work. Based in Vashi, Navi Mumbai." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a66c2" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#">
+        <img src="logo.jpeg" alt="Propergenix Pvt Ltd Logo" class="site-logo">
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">Menu</button>
+      <nav id="mainNav" class="nav">
+        <a href="#about">About</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video autoplay muted loop playsinline id="background-video" poster="poster.jpg">
+        <source src="190485-888122631_tiny.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="video-overlay"></div>
+      <div class="container">
+        <h1>Driven by trust. Defined by service.</h1>
+        <p class="lead">Comprehensive car rentals, dealership, finance, insurance, RTO, and manpower solutions across Navi Mumbai.</p>
+        <a class="btn" href="#contact">Take a Ride / Enquire</a>
+      </div>
+    </section>
+
+    <section id="about" class="container card">
+      <h2>About us</h2>
+      <p>
+         Established in 2019, <strong>Propergenix Pvt. Ltd.</strong> is a trusted multi-service company based in <strong>Navi Mumbai</strong>.  
+         We offer a complete range of automotive and business solutions, including <strong>car rentals</strong>, <strong>new and used car dealership</strong>, 
+        <strong>vehicle finance and loans</strong>, <strong>car insurance</strong>, and <strong>RTO documentation services</strong>.  
+        In addition, we provide reliable <strong>labour supply and manpower solutions</strong> to workshops, factories, and corporate clients across Maharashtra.  
+        With a commitment to <strong>efficiency, transparency, and customer satisfaction</strong>, Propergenix continues to deliver professional services 
+        that make mobility and business operations simpler and more dependable.
+       </p>
+    </section>
+
+    <section id="fleet" class="container">
+      <h2>Our Fleet</h2>
+      <div class="grid fleet-grid">
+        <article class="fleet-card"><img src="images/Hyundai-Verna.jpeg" alt="Hyundai Verna"><h3>Sedan</h3></article>
+        <article class="fleet-card"><img src="images/Aura.jpeg" alt="Hyundai Aura"><h3>Sedan</h3></article>
+        <article class="fleet-card"><img src="images/innova.jpeg" alt="Toyota Innova"><h3>SUV</h3></article>
+        <article class="fleet-card"><img src="images/ertiga.jpeg" alt="Maruti Ertiga"><h3>SUV</h3></article>
+      </div>
+    </section>
+
+    <section id="services" class="container card">
+      <h2>Our Services</h2>
+      <div class="grid services-grid">
+        <div class="service service-card">
+          <img src="icons/car-rental.png" alt="Car Rental Icon" class="service-icon">
+          <h4>Rental services</h4>
+          <p>Short & long term automobile rentals. Fleet management partnerships available.</p>
+          <button class="btn-more" type="button" onclick="openModal('rental-modal')">Know More</button>
+        </div>
+
+        <div class="service service-card">
+          <img src="icons/dealership-handshake.png" alt="Car Dealership Icon" class="service-icon">
+          <h4>Dealership of Cars</h4>
+          <p>
+               New and used cars,  
+               complete documentation,  
+              and delivery within 30 days.
+          </p>
+
+          <button class="btn-more" type="button" onclick="openModal('dealership-modal')">Know More</button>
+        </div>
+
+        <div class="service service-card">
+          <img src="icons/car-loan.png" alt="Car Loan Icon" class="service-icon">
+          <h4>Finance & Loan</h4>
+          <p>Finance from private lenders and nationalized banks - 80%-90% coverage available.</p>
+          <button class="btn-more" type="button" onclick="openModal('finance-modal')">Know More</button>
+        </div>
+
+        <div class="service service-card">
+          <img src="icons/car-insurance.png" alt="Insurance and RTO Icon" class="service-icon">
+          <h4>Insurance & RTO Work</h4>
+          <p>Zero dep car insurance, RTO documentation: RC, tax, fitness, T-permit, etc.</p>
+          <button class="btn-more" type="button" onclick="openModal('insurance-modal')">Know More</button>
+        </div>
+
+        <div class="service service-card">
+          <img src="icons/labour-supply.png" alt="Labour Supply Icon" class="service-icon">
+          <h4>Labour Supply</h4>
+          <p>Skilled & unskilled labour with supervisors for workshops, factories and housekeeping.</p>
+          <button class="btn-more" type="button" onclick="openModal('labour-modal')">Know More</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container card contact-card">
+      <h2>Get in touch</h2>
+      <div class="contact-details-map-container">
+        <div class="google-map-embed">
+          <iframe title="Propergenix Pvt Ltd Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15084.316132859347!2d73.0000309!3d19.0656014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c141a2d6a2b7%3A0xdab7751875682e32!2sHaware%20Fantasia%20Business%20Park!5e0!3m2!1sen!2sin!4v1731244800000!5m2!1sen!2sin" width="100%" height="350" style="border:0;" allowfullscreen loading="lazy"></iframe>
+        </div>
+
+        <form action="https://formspree.io/f/mnnlqbrr" method="POST" class="contact-form">
+          <input type="hidden" name="_subject" value="New enquiry from Propergenix Pvt Ltd">
+          <input type="hidden" name="_next" value="thank-you.html">
+          <label>Full name <input type="text" name="name" required></label>
+          <label>Email address <input type="email" name="email" required></label>
+          <label>Mobile Number <input type="tel" name="phone" pattern="[0-9+\s-]{7,}" required></label>
+          <label>Message <textarea name="message" rows="4" required></textarea></label>
+          <input type="text" name="_gotcha" style="display:none" aria-hidden="true">
+          <button class="btn" type="submit">Submit</button>
+        </form>
+
+        <div class="contact-details">
+          <p><strong>Address:</strong> F-134, Haware Fantasia Business Park, Plot No. 47, Sector-30A, Vashi, Navi Mumbai - 400 703</p>
+          <p><strong>Phone:</strong> <a href="tel:+919653481873">+91 9653481873</a></p>
+          <p><strong>Email:</strong> <a href="mailto:propergenix@gmail.com">propergenix@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modals -->
+  <div id="rental-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('rental-modal')">&times;</span>
+      <h3>Rental services</h3>
+      <p>Flexible rentals for daily commutes to long-term use. Self-drive or chauffeur-driven, corporate GST invoicing, and transparent pricing.</p>
+    </div>
+  </div>
+
+  <div id="dealership-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('dealership-modal')">&times;</span>
+      <h3>Dealership of Cars</h3>
+      <p>New and certified pre-owned vehicles with complete documentation, insurance, and RC transfer. Smooth, transparent, on-time delivery.</p>
+    </div>
+  </div>
+
+  <div id="finance-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('finance-modal')">&times;</span>
+      <h3>Finance & Loan</h3>
+      <p>Fast financing via trusted banks and lenders. Low interest, minimal paperwork, flexible repayment. Balance transfers and top-ups available.</p>
+    </div>
+  </div>
+
+  <div id="insurance-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('insurance-modal')">&times;</span>
+      <h3>Insurance & RTO Work</h3>
+      <p>Zero-dep and comprehensive insurance with quick claims support. RTO services for RC transfers, permits, fitness, renewals, and more.</p>
+    </div>
+  </div>
+
+  <div id="labour-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('labour-modal')">&times;</span>
+      <h3>Labour Supply</h3>
+      <p>Reliable staffing for industries and facilities. Skilled/unskilled workers with supervision and compliance handled.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="yr"></span> Propergenix Pvt Ltd · Developed & maintained by 
+        <a href="https://www.linkedin.com/in/aditya-shingade-8462312a5/" target="_blank" rel="noopener noreferrer" style="color: #ffffff; text-decoration: underline;">
+        Aditya Shingade </a>
+      </p>
+      <div class="sm-links">
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="sm-link">
+          <svg viewBox="0 0 448 512" width="24" height="24" aria-hidden="true">
+            <path fill="currentColor" d="M224 202.7A53.3 53.3 0 1 0 277.3 256 53.38 53.38 0 0 0 224 202.7Zm124.7-41a54.9 54.9 0 0 0-31.5-31.5C298.8 120 224 120 224 120s-74.8 0-93.2 10.2a54.9 54.9 0 0 0-31.5 31.5C89 139.2 89 224 89 224s0 74.8 10.2 93.2a54.9 54.9 0 0 0 31.5 31.5C149.2 358 224 358 224 358s74.8 0 93.2-10.2a54.9 54.9 0 0 0 31.5-31.5C358 298.8 358 224 358 224s0-74.8-9.3-62.3ZM224 338a114 114 0 1 1 114-114A114 114 0 0 1 224 338Zm146.4-206.6a26.6 26.6 0 1 1-26.6-26.6 26.6 26.6 0 0 1 26.6 26.6Z"/>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="sm-link">
+          <svg viewBox="0 0 320 512" width="24" height="24" aria-hidden="true">
+            <path fill="currentColor" d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.2V288z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
